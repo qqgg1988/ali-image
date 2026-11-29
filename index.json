@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 152,
+ "count": 157,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -778,6 +778,15 @@
    "size": 90450
   },
   {
+   "file": "guo-li-court.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/guo-li-court.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 211778
+  },
+  {
    "file": "haicheng-city.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/haicheng-city.jpg",
    "date": "2026-11-22",
@@ -956,6 +965,15 @@
    "note": "维基共享资源，两位死者照片",
    "post": "2026-11-02-2.md",
    "size": 68614
+  },
+  {
+   "file": "loveland-iguana.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 837743
   },
   {
    "file": "mad-trapper-posse.jpg",
@@ -1255,6 +1273,15 @@
    "size": 70199
   },
   {
+   "file": "this-man.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/this-man.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 55288
+  },
+  {
    "file": "tianqi-map-1626.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tianqi-map-1626.jpg",
    "date": "2026-11-14",
@@ -1327,6 +1354,15 @@
    "size": 75272
   },
   {
+   "file": "white-bird.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/white-bird.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 174996
+  },
+  {
    "file": "wow-printout.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/wow-printout.jpg",
    "date": "2026-11-03",
@@ -1343,6 +1379,15 @@
    "note": "毕加索《梦》，1932年，来源：The Art Wolf；画布破洞位于画中人物手臂处",
    "post": "2026-11-08-early-2.md",
    "size": 66404
+  },
+  {
+   "file": "yingkou-dragon.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yingkou-dragon.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 386678
   },
   {
    "file": "yuba-thumb.jpg",
