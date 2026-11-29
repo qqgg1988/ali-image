@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 152 张。完整索引见 image_index.json。
+共 157 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -93,6 +93,7 @@
 | 2026-11-20 | 81分钟搬走5亿美元，35年过去墙上还挂着空画框：加德纳美术馆劫案 | gardner-empty-frames.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/gardner-empty-frames.jpg |
 | 2026-11-13 | 每8分钟响一次，响6小时又静26小时，5000光年外有颗死星在打点：GPM J071507 | gpm-j071507.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/gpm-j071507.png |
 | 2026-11-10 | 硬盘先被拆下来，人才消失：检察官雷·格里卡失踪案 | gricar.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/gricar.png |
+|  |  | guo-li-court.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/guo-li-court.jpg |
 | 2026-11-22 | 提前9小时拉响警报，一百万人撤出，地震还是来了：1975年海城地震预报 | haicheng-city.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/haicheng-city.jpg |
 | 2026-11-20 | 副司令写了备忘录，国防部说没这回事：伦德尔沙姆森林事件 | halt-memo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/halt-memo.jpg |
 | 2026-11-05 | 孙辈一分没留，狗先分到1200万美元：赫尔姆斯利遗产案 | helmsley-mausoleum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/helmsley-mausoleum.jpg |
@@ -113,6 +114,7 @@
 | 2026-11-07 | 48年没有名字，DNA还她一个名字：沙丘女士案 | lady-of-the-dunes.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lady-of-the-dunes.jpg |
 | 2026-11-09 | 监控里他突然起身狂奔，翻过两米围栏冲进向日葵田：拉尔斯·米坦克失踪案 | lars-mittank.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lars-mittank.jpg |
 | 2026-11-02 | “18点30分，服下胶囊，等待信号。”写下这行字后，两个人戴着铅面具死了：巴西铅面具案 | lead-masks.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lead-masks.jpg |
+|  |  | loveland-iguana.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg |
 | 2026-11-04 | 一个名字是借来的，追了他六周的人到死都没听他说过一句话：疯狂捕手 | mad-trapper-posse.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/mad-trapper-posse.jpg |
 | 2026-11-04 | 汽车出现一百多年之前，这片沙漠上空就已经有光在飘：马法之光 | marfa-lights.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/marfa-lights.jpg |
 | 2026-11-22 | 撞车19分钟后，警察赶到时她已经不见了：莫拉·默里失踪案 | maura-route112.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/maura-route112.jpg |
@@ -146,6 +148,7 @@
 | 2026-11-20 | 他抢着承认自己是杀人犯，法院却死活不认：王书金案 | supreme-court-circuit4.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/supreme-court-circuit4.jpg |
 | 2026-11-05 | 全镇只有2%的人听见，仪器却什么都没录到：塔奥斯嗡嗡声 | taos-pueblo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/taos-pueblo.jpg |
 | 2026-11-04 | 战斗机刚要开火，武器面板当场熄了：1976年德黑兰UFO拦截事件 | tehran-f4.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tehran-f4.jpg |
+|  |  | this-man.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/this-man.jpg |
 | 2026-11-14 | 火药库炸了，死者衣服却不翼而飞：王恭厂大爆炸 | tianqi-map-1626.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tianqi-map-1626.jpg |
 | 2026-11-12 | 逃368万过路费判无期，重审改判两年半：禹州天价过路费案 | toll-plaza.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/toll-plaza.jpg |
 | 2026-11-04 | 天上多出一个太阳，2150平方公里森林被推平，现场却没有坑：通古斯大爆炸 | tunguska-trees.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tunguska-trees.jpg |
@@ -154,8 +157,10 @@
 | 2026-11-22 | 每到春秋就响，整个太平洋都听得见，三十多年找不到声源：深海异响Upsweep | upsweep-spectrogram.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/upsweep-spectrogram.jpg |
 | 2026-11-09 | 房子一平没住，3900万欧元定金先没了：利奥波德别墅案 | villa-leopolda.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/villa-leopolda.jpg |
 | 2026-11-07 | 亮了二十年，暗下去又亮回来：VT J1906+0849 | vt-j1906-radio.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/vt-j1906-radio.png |
+|  |  | white-bird.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/white-bird.jpg |
 | 2026-11-03 | 只响了72秒、48年再没出现，科学家却说可能不是外星人：Wow!信号 | wow-printout.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/wow-printout.jpg |
 | 2026-11-08 | 一肘下去，1.39亿美元的毕加索破了个洞：永利《梦》案 | wynn-le-reve.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/wynn-le-reve.jpg |
+|  |  | yingkou-dragon.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yingkou-dragon.png |
 | 2026-11-02 | 食物和暖气就在手边，他却在小屋里撑了三个月，最后活活饿死：优巴县五人失踪案 | yuba-thumb.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yuba-thumb.jpg |
 | 2026-11-05 | 65年没有名字，DNA终于把他还给了世界：纸箱男童案 | zarelli-tombstone.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/zarelli-tombstone.jpg |
 | 2026-11-11 | “死人”活着走回村，被判死缓的人怎么办：赵作海案 | zhao.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/zhao.jpg |
