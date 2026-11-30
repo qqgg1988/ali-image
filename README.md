@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 157 张。完整索引见 image_index.json。
+共 162 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -101,6 +101,7 @@
 | 2026-11-12 | 找了40年，实验室里造不出来，天上一次出现26条：三氢离子的"禁戒之光" | hh211.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/hh211.png |
 | 2026-11-04 | 雪地上的脚印只来不回，凶手杀完人还住了几天：欣特卡伊费克灭门案 | hinterkaifeck-farm.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/hinterkaifeck-farm.jpg |
 | 2026-11-11 | 开了4小时枪，“小绿人”一个没倒下：凯利-霍普金斯维尔遭遇 | hopkinsville.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/hopkinsville.png |
+|  |  | ibm-5100.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/ibm-5100.jpg |
 |  |  | isdal-sketch.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/isdal-sketch.jpg |
 | 2026-11-03 | 用了八个假名、撕掉所有标签，她却连名字都没留下：冰谷女 | isdal-sketch.webp | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/isdal-sketch.webp |
 | 2026-11-06 | 机长说它比航母还大两倍，跟了747整整640公里：日航1628号班机事件 | jal1628-sketch.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/jal1628-sketch.jpg |
@@ -114,6 +115,7 @@
 | 2026-11-07 | 48年没有名字，DNA还她一个名字：沙丘女士案 | lady-of-the-dunes.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lady-of-the-dunes.jpg |
 | 2026-11-09 | 监控里他突然起身狂奔，翻过两米围栏冲进向日葵田：拉尔斯·米坦克失踪案 | lars-mittank.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lars-mittank.jpg |
 | 2026-11-02 | “18点30分，服下胶囊，等待信号。”写下这行字后，两个人戴着铅面具死了：巴西铅面具案 | lead-masks.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lead-masks.jpg |
+|  |  | lee-kun-hee.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lee-kun-hee.jpg |
 |  |  | loveland-iguana.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg |
 | 2026-11-04 | 一个名字是借来的，追了他六周的人到死都没听他说过一句话：疯狂捕手 | mad-trapper-posse.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/mad-trapper-posse.jpg |
 | 2026-11-04 | 汽车出现一百多年之前，这片沙漠上空就已经有光在飘：马法之光 | marfa-lights.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/marfa-lights.jpg |
@@ -124,6 +126,7 @@
 |  |  | media-generation-nanda-case-board-base-0-ed76855f-786f-49d9-82ce-4ac354c7a6ce.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/media-generation-nanda-case-board-base-0-ed76855f-786f-49d9-82ce-4ac354c7a6ce.jpg |
 |  |  | media-generation-nanda-case-board-base-1794875198.json | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/media-generation-nanda-case-board-base-1794875198.json |
 | 2026-11-13 | 测谎过了，物证被当垃圾扔了：凤凰山孟照国事件 | meng-zhaoguo-jingpo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/meng-zhaoguo-jingpo.jpg |
+|  |  | missy-bevers-church-aerial.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/missy-bevers-church-aerial.jpg |
 |  |  | naga-fireball-commons-182.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-182.jpg |
 |  |  | naga-fireball-commons-185.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-185.jpg |
 | 2026-11-13 | 风水师说遗嘱是真的，法官说遗嘱是假的，830亿就这么没了：龚如心遗产案 | nina-tower-night.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-tower-night.jpg |
@@ -155,11 +158,13 @@
 | 2026-11-14 | 晴空万里，天上掉下生肉：肯塔基肉雨 | turkey-vulture.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/turkey-vulture.jpg |
 | 2026-11-12 | 下降杆推到底，直升机却自己爬升1800英尺：科恩直升机事件 | uh1h-huey.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/uh1h-huey.jpg |
 | 2026-11-22 | 每到春秋就响，整个太平洋都听得见，三十多年找不到声源：深海异响Upsweep | upsweep-spectrogram.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/upsweep-spectrogram.jpg |
+|  |  | vela-double-flash.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/vela-double-flash.png |
 | 2026-11-09 | 房子一平没住，3900万欧元定金先没了：利奥波德别墅案 | villa-leopolda.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/villa-leopolda.jpg |
 | 2026-11-07 | 亮了二十年，暗下去又亮回来：VT J1906+0849 | vt-j1906-radio.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/vt-j1906-radio.png |
 |  |  | white-bird.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/white-bird.jpg |
 | 2026-11-03 | 只响了72秒、48年再没出现，科学家却说可能不是外星人：Wow!信号 | wow-printout.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/wow-printout.jpg |
 | 2026-11-08 | 一肘下去，1.39亿美元的毕加索破了个洞：永利《梦》案 | wynn-le-reve.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/wynn-le-reve.jpg |
+|  |  | yanan-elevated-road.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yanan-elevated-road.jpg |
 |  |  | yingkou-dragon.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yingkou-dragon.png |
 | 2026-11-02 | 食物和暖气就在手边，他却在小屋里撑了三个月，最后活活饿死：优巴县五人失踪案 | yuba-thumb.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yuba-thumb.jpg |
 | 2026-11-05 | 65年没有名字，DNA终于把他还给了世界：纸箱男童案 | zarelli-tombstone.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/zarelli-tombstone.jpg |
