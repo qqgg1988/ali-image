@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 157,
+ "count": 162,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -850,6 +850,15 @@
    "size": 719543
   },
   {
+   "file": "ibm-5100.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/ibm-5100.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1516623
+  },
+  {
    "file": "isdal-sketch.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/isdal-sketch.jpg",
    "date": "",
@@ -967,6 +976,15 @@
    "size": 68614
   },
   {
+   "file": "lee-kun-hee.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lee-kun-hee.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 81828
+  },
+  {
    "file": "loveland-iguana.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg",
    "date": "",
@@ -1055,6 +1073,15 @@
    "note": "黑龙江镜泊湖一带山林实景，来源：维基共享资源；事发地五常凤凰山无可靠公开原图，此图非事发地",
    "post": "2026-11-13-reserve-1.md",
    "size": 148495
+  },
+  {
+   "file": "missy-bevers-church-aerial.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/missy-bevers-church-aerial.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 2415773
   },
   {
    "file": "naga-fireball-commons-182.jpg",
@@ -1336,6 +1363,15 @@
    "size": 51226
   },
   {
+   "file": "vela-double-flash.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/vela-double-flash.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 40678
+  },
+  {
    "file": "villa-leopolda.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/villa-leopolda.jpg",
    "date": "2026-11-09",
@@ -1379,6 +1415,15 @@
    "note": "毕加索《梦》，1932年，来源：The Art Wolf；画布破洞位于画中人物手臂处",
    "post": "2026-11-08-early-2.md",
    "size": 66404
+  },
+  {
+   "file": "yanan-elevated-road.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yanan-elevated-road.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1933879
   },
   {
    "file": "yingkou-dragon.png",
