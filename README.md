@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 167 张。完整索引见 image_index.json。
+共 171 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -72,11 +72,15 @@
 |  |  | 2026-11-28-knoxville-skyline.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-11-28-knoxville-skyline.jpg |
 |  |  | 2026-11-28-masson-pine.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-11-28-masson-pine.jpg |
 |  |  | 2026-11-28-sheikh-mohammed.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-11-28-sheikh-mohammed.jpg |
-| 2026-12-01 | 失踪在袭击前一天，却被认定死在袭击里：斯内哈·菲利普 | 2026-12-01-1-wtc-aerial.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-1-wtc-aerial.jpg |
-| 2026-12-01 | 打气球的摊子，六支枪全是真枪：赵春华气球枪案 | 2026-12-01-2-balloon-game.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-2-balloon-game.jpg |
-| 2026-12-01 | 一句我漂亮吗，问遍了整个日本：裂口女 | 2026-12-01-3-kuchisake-onna.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-3-kuchisake-onna.jpg |
-| 2026-12-01 | 一张星图，画出了全世界默认的外星人：灰人档案 | 2026-12-01-4-alien-grey.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-4-alien-grey.png |
-| 2026-12-01 | 两亿七千万年的石头上，长出六个大字：平塘藏字石 | 2026-12-01-reserve-1-pingtang.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-reserve-1-pingtang.jpg |
+|  |  | 2026-12-01-1-wtc-aerial.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-1-wtc-aerial.jpg |
+|  |  | 2026-12-01-2-balloon-game.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-2-balloon-game.jpg |
+|  |  | 2026-12-01-3-kuchisake-onna.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-3-kuchisake-onna.jpg |
+|  |  | 2026-12-01-4-alien-grey.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-4-alien-grey.png |
+|  |  | 2026-12-01-reserve-1-pingtang.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-reserve-1-pingtang.jpg |
+|  |  | 2026-12-02-1-belvedere-hotel.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-1-belvedere-hotel.jpg |
+|  |  | 2026-12-02-2-west-lake-hangzhou.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-2-west-lake-hangzhou.jpg |
+|  |  | 2026-12-02-3-er-trauma-room.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-3-er-trauma-room.jpg |
+|  |  | 2026-12-02-4-enfield-map.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-4-enfield-map.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
