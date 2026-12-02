@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 167,
+ "count": 171,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -591,47 +591,83 @@
   {
    "file": "2026-12-01-1-wtc-aerial.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-1-wtc-aerial.jpg",
-   "date": "2026-12-01",
-   "title": "失踪在袭击前一天，却被认定死在袭击里：斯内哈·菲利普",
-   "note": "维基共享资源，二零零一年三月世贸中心航拍图，事发地实景",
-   "post": "2026-12-01-1.md",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
    "size": 1290675
   },
   {
    "file": "2026-12-01-2-balloon-game.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-2-balloon-game.jpg",
-   "date": "2026-12-01",
-   "title": "打气球的摊子，六支枪全是真枪：赵春华气球枪案",
-   "note": "维基共享资源，同型气球射击摊实景，非赵春华本人摊位",
-   "post": "2026-12-01-2.md",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
    "size": 377179
   },
   {
    "file": "2026-12-01-3-kuchisake-onna.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-3-kuchisake-onna.jpg",
-   "date": "2026-12-01",
-   "title": "一句我漂亮吗，问遍了整个日本：裂口女",
-   "note": "维基共享资源，江户时代绘本《绘本小夜时雨》中的裂口女形象，公共领域",
-   "post": "2026-12-01-3.md",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
    "size": 1398507
   },
   {
    "file": "2026-12-01-4-alien-grey.png",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-4-alien-grey.png",
-   "date": "2026-12-01",
-   "title": "一张星图，画出了全世界默认的外星人：灰人档案",
-   "note": "维基共享资源，灰人形象示意图，CC0",
-   "post": "2026-12-01-4.md",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
    "size": 2387499
   },
   {
    "file": "2026-12-01-reserve-1-pingtang.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-01-reserve-1-pingtang.jpg",
-   "date": "2026-12-01",
-   "title": "两亿七千万年的石头上，长出六个大字：平塘藏字石",
-   "note": "维基共享资源，贵州平塘县实景，非藏字石本身",
-   "post": "2026-12-01-reserve-1.md",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
    "size": 2012099
+  },
+  {
+   "file": "2026-12-02-1-belvedere-hotel.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-1-belvedere-hotel.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1286556
+  },
+  {
+   "file": "2026-12-02-2-west-lake-hangzhou.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-2-west-lake-hangzhou.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1531737
+  },
+  {
+   "file": "2026-12-02-3-er-trauma-room.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-3-er-trauma-room.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 554848
+  },
+  {
+   "file": "2026-12-02-4-enfield-map.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-4-enfield-map.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 319938
   },
   {
    "file": "aguadilla-airport.jpg",
