@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 171,
+ "count": 176,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -760,6 +760,15 @@
    "size": 58569
   },
   {
+   "file": "calvine-ufo.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-ufo.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 58569
+  },
+  {
    "file": "cash-landrum.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/cash-landrum.jpg",
    "date": "2026-11-10",
@@ -1192,6 +1201,15 @@
    "size": 367307
   },
   {
+   "file": "nina-wang-portrait.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-wang-portrait.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 512845
+  },
+  {
    "file": "pentagon-uap-radar-2023.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pentagon-uap-radar-2023.jpg",
    "date": "2026-11-22",
@@ -1264,6 +1282,15 @@
    "size": 366965
   },
   {
+   "file": "saginomiya-station.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/saginomiya-station.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 373216
+  },
+  {
    "file": "scales-justice.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scales-justice.jpg",
    "date": "2026-11-04",
@@ -1327,6 +1354,15 @@
    "size": 67668
   },
   {
+   "file": "somerton-man.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/somerton-man.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 78296
+  },
+  {
    "file": "south-station-1970.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/south-station-1970.jpg",
    "date": "2026-11-12",
@@ -1361,6 +1397,15 @@
    "note": "最高人民法院第四巡回法庭大楼外景，郑州，维基共享资源照片；非审理本案的法院，仅作法院建筑示意",
    "post": "2026-11-20-2.md",
    "size": 302163
+  },
+  {
+   "file": "taihang-mountains.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/taihang-mountains.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 210326
   },
   {
    "file": "taos-pueblo.jpg",
