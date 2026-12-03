@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 176 张。完整索引见 image_index.json。
+共 179 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -81,6 +81,9 @@
 |  |  | 2026-12-02-2-west-lake-hangzhou.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-2-west-lake-hangzhou.jpg |
 |  |  | 2026-12-02-3-er-trauma-room.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-3-er-trauma-room.jpg |
 |  |  | 2026-12-02-4-enfield-map.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-02-4-enfield-map.jpg |
+|  |  | 2026-12-03-1-kesse-poi.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-03-1-kesse-poi.jpg |
+|  |  | 2026-12-03-2-stanley-ho.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-03-2-stanley-ho.jpg |
+|  |  | 2026-12-03-4-flir1-frame.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-03-4-flir1-frame.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
