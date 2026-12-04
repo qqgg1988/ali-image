@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 179 张。完整索引见 image_index.json。
+共 184 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -84,6 +84,11 @@
 |  |  | 2026-12-03-1-kesse-poi.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-03-1-kesse-poi.jpg |
 |  |  | 2026-12-03-2-stanley-ho.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-03-2-stanley-ho.jpg |
 |  |  | 2026-12-03-4-flir1-frame.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-03-4-flir1-frame.jpg |
+|  |  | 2026-12-04-1-austin-skyline.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-1-austin-skyline.jpg |
+|  |  | 2026-12-04-2-jiangxi-court.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-2-jiangxi-court.jpg |
+|  |  | 2026-12-04-3-kyiv-skyline.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-3-kyiv-skyline.jpg |
+|  |  | 2026-12-04-4-2062-ridge.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-4-2062-ridge.jpg |
+|  |  | 2026-12-04-reserve-1-kunlun.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-reserve-1-kunlun.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
