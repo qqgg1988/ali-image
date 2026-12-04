@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 179,
+ "count": 184,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -695,6 +695,51 @@
    "note": "",
    "post": "",
    "size": 6049
+  },
+  {
+   "file": "2026-12-04-1-austin-skyline.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-1-austin-skyline.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 272144
+  },
+  {
+   "file": "2026-12-04-2-jiangxi-court.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-2-jiangxi-court.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 143653
+  },
+  {
+   "file": "2026-12-04-3-kyiv-skyline.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-3-kyiv-skyline.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 102534
+  },
+  {
+   "file": "2026-12-04-4-2062-ridge.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-4-2062-ridge.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 43951
+  },
+  {
+   "file": "2026-12-04-reserve-1-kunlun.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-reserve-1-kunlun.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 281382
   },
   {
    "file": "aguadilla-airport.jpg",
