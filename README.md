@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 189 张。完整索引见 image_index.json。
+共 190 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -89,6 +89,7 @@
 |  |  | 2026-12-04-3-kyiv-skyline.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-3-kyiv-skyline.jpg |
 |  |  | 2026-12-04-4-2062-ridge.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-4-2062-ridge.jpg |
 |  |  | 2026-12-04-reserve-1-kunlun.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-04-reserve-1-kunlun.jpg |
+|  |  | 2026-12-05-1-lawson-poster.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-05-1-lawson-poster.jpg |
 |  |  | 2026-12-05-1-somerton-deathsite.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-05-1-somerton-deathsite.jpg |
 |  |  | 2026-12-05-2-ecclestone.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-05-2-ecclestone.jpg |
 |  |  | 2026-12-05-3-ichimatsu.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-05-3-ichimatsu.jpg |
