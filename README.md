@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 198 张。完整索引见 image_index.json。
+共 199 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -102,6 +102,7 @@
 |  |  | 2026-12-06-5-uap.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-5-uap.jpg |
 |  |  | 2026-12-06-6-alligator.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-6-alligator.jpg |
 |  |  | 2026-12-06-7-mirror.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-7-mirror.jpg |
+|  |  | 2026-12-06-8-onichild.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-8-onichild.jpg |
 |  |  | 2026-12-06-reserve-wuhou.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-reserve-wuhou.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
