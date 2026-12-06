@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 190,
+ "count": 193,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -794,6 +794,33 @@
    "note": "",
    "post": "",
    "size": 1767879
+  },
+  {
+   "file": "2026-12-06-5-uap.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-5-uap.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 60418
+  },
+  {
+   "file": "2026-12-06-6-alligator.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-6-alligator.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 294273
+  },
+  {
+   "file": "2026-12-06-7-mirror.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-7-mirror.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 262444
   },
   {
    "file": "aguadilla-airport.jpg",
