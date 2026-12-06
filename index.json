@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 193,
+ "count": 198,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -796,6 +796,42 @@
    "size": 1767879
   },
   {
+   "file": "2026-12-06-1-saintexupery.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-1-saintexupery.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 31825
+  },
+  {
+   "file": "2026-12-06-2-dongyang.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-2-dongyang.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 235193
+  },
+  {
+   "file": "2026-12-06-3-mars.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-3-mars.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 205578
+  },
+  {
+   "file": "2026-12-06-4-elkhorn.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-4-elkhorn.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 391368
+  },
+  {
    "file": "2026-12-06-5-uap.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-5-uap.jpg",
    "date": "",
@@ -821,6 +857,15 @@
    "note": "",
    "post": "",
    "size": 262444
+  },
+  {
+   "file": "2026-12-06-reserve-wuhou.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-06-reserve-wuhou.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 242201
   },
   {
    "file": "aguadilla-airport.jpg",
