@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 204,
+ "count": 205,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -875,6 +875,15 @@
    "note": "",
    "post": "",
    "size": 242201
+  },
+  {
+   "file": "2026-12-07-1-tedford.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-07-1-tedford.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 356481
   },
   {
    "file": "2026-12-07-1-yuba.jpg",
