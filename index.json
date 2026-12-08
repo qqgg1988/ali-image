@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 205,
+ "count": 210,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -967,6 +967,15 @@
    "size": 87906
   },
   {
+   "file": "badong-bridge.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/badong-bridge.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 429760
+  },
+  {
    "file": "belgian-f16.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/belgian-f16.jpg",
    "date": "2026-11-07",
@@ -1435,6 +1444,15 @@
    "size": 2415773
   },
   {
+   "file": "montauk-beach.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/montauk-beach.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 213973
+  },
+  {
    "file": "naga-fireball-commons-182.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-182.jpg",
    "date": "",
@@ -1469,6 +1487,15 @@
    "note": "",
    "post": "",
    "size": 512845
+  },
+  {
+   "file": "panama-cloudforest.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/panama-cloudforest.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 262402
   },
   {
    "file": "pentagon-uap-radar-2023.jpg",
@@ -1588,6 +1615,15 @@
    "size": 2756823
   },
   {
+   "file": "sichuan-bamboo.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sichuan-bamboo.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 225463
+  },
+  {
    "file": "sodder-billboard.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sodder-billboard.jpg",
    "date": "2026-11-06",
@@ -1649,6 +1685,15 @@
    "note": "星舰第 8 次飞行时拍摄的高空尾焰，来源：维基共享资源；与当晚佛州目击同为暮光尾焰现象，此图非当晚画面",
    "post": "2026-11-14-extra-ufo-night.md",
    "size": 50783
+  },
+  {
+   "file": "steve-aurora.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/steve-aurora.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 515534
   },
   {
    "file": "supreme-court-circuit4.jpg",
