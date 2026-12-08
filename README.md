@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 205 张。完整索引见 image_index.json。
+共 210 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -114,6 +114,7 @@
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
 | 2026-11-04 | 取1000块只扣1块钱，他按了171次：许霆案 | atm.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/atm.jpg |
+|  |  | badong-bridge.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/badong-bridge.jpg |
 | 2026-11-07 | 战斗机锁住了它三次，飞行员却什么都没看见：比利时UFO浪潮 | belgian-f16.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/belgian-f16.jpg |
 | 2026-11-21 | 离一次婚，前妻直接变女首富，投票权还全还了回去：贝佐斯离婚案 | bezos-2017.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bezos-2017.jpg |
 | 2026-11-08 | 十天咬死七条狗，血却一滴不剩：布莱登伯勒野兽 | bladenboro-bobcat.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bladenboro-bobcat.jpg |
@@ -166,10 +167,12 @@
 |  |  | media-generation-nanda-case-board-base-1794875198.json | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/media-generation-nanda-case-board-base-1794875198.json |
 | 2026-11-13 | 测谎过了，物证被当垃圾扔了：凤凰山孟照国事件 | meng-zhaoguo-jingpo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/meng-zhaoguo-jingpo.jpg |
 |  |  | missy-bevers-church-aerial.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/missy-bevers-church-aerial.jpg |
+|  |  | montauk-beach.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/montauk-beach.jpg |
 |  |  | naga-fireball-commons-182.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-182.jpg |
 |  |  | naga-fireball-commons-185.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-185.jpg |
 | 2026-11-13 | 风水师说遗嘱是真的，法官说遗嘱是假的，830亿就这么没了：龚如心遗产案 | nina-tower-night.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-tower-night.jpg |
 |  |  | nina-wang-portrait.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-wang-portrait.jpg |
+|  |  | panama-cloudforest.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/panama-cloudforest.jpg |
 | 2026-11-22 | 雷达算出2.5马赫，文件却说证据不够：五角大楼UAP第八批解密 | pentagon-uap-radar-2023.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pentagon-uap-radar-2023.jpg |
 | 2026-11-10 | 戴着猪面具砸劳力士店，被抓的那个说自己也是受害者：贝拉吉奥猪面具劫案 | pigmask-gonzalez.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pigmask-gonzalez.jpg |
 | 2026-11-22 | 四次判了死刑，第八年他无罪走出法庭：念斌案 | pingtan-bridge.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pingtan-bridge.jpg |
@@ -183,6 +186,7 @@
 | 2026-11-14 | 进了酒吧，就再也没出来：布莱恩·沙弗失踪案 | shaffer-gateway.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shaffer-gateway.jpg |
 | 2026-11-05 | 飞机掉进海里，军方捞了三天，什么都没有：沙格港事件 | shag-harbour.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shag-harbour.jpg |
 | 2026-11-07 | 扶起一个人，赔了45876元：彭宇案 | shuiximen-square.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shuiximen-square.jpg |
+|  |  | sichuan-bamboo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sichuan-bamboo.jpg |
 | 2026-11-06 | 五个孩子在圣诞夜大火里消失，灰烬里却连一根骨头都没有：索德尔五兄妹失踪案 | sodder-billboard.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sodder-billboard.jpg |
 |  |  | somerton-beach.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/somerton-beach.jpg |
 | 2026-11-04 | 口袋里揣着“到此结束”，他却连名字都没留下：索默顿人案 | somerton-beach.webp | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/somerton-beach.webp |
@@ -190,6 +194,7 @@
 | 2026-11-12 | 杀完人自己打电话报案，挂电话前先笑一声：波士顿"咯咯笑"杀手 | south-station-1970.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/south-station-1970.jpg |
 | 2026-11-13 | 毕业典礼第二天，三个人在家里凭空消失了：斯普林菲尔德三人失踪案 | springfield-downtown.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/springfield-downtown.jpg |
 | 2026-11-14 | 全国飞机停飞，天上那个发光的东西还在飞：11月13日全美UFO之夜 | starship-flight8.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/starship-flight8.jpg |
+|  |  | steve-aurora.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/steve-aurora.jpg |
 | 2026-11-20 | 他抢着承认自己是杀人犯，法院却死活不认：王书金案 | supreme-court-circuit4.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/supreme-court-circuit4.jpg |
 |  |  | taihang-mountains.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/taihang-mountains.jpg |
 | 2026-11-05 | 全镇只有2%的人听见，仪器却什么都没录到：塔奥斯嗡嗡声 | taos-pueblo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/taos-pueblo.jpg |
