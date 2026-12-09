@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 210,
+ "count": 215,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1021,6 +1021,15 @@
    "size": 36761
   },
   {
+   "file": "buckeye-desert.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/buckeye-desert.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 166208
+  },
+  {
    "file": "calvine-photo.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-photo.jpg",
    "date": "2026-11-14",
@@ -1064,6 +1073,15 @@
    "note": "法槌，维基共享资源照片，非案件当事人或现场照片",
    "post": "2026-11-06-2.md",
    "size": 641861
+  },
+  {
+   "file": "dakeng-trail.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/dakeng-trail.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 461052
   },
   {
    "file": "devil.jpg",
@@ -1507,6 +1525,15 @@
    "size": 133042
   },
   {
+   "file": "petit-trianon.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/petit-trianon.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 269388
+  },
+  {
    "file": "pigmask-gonzalez.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pigmask-gonzalez.jpg",
    "date": "2026-11-10",
@@ -1604,6 +1631,15 @@
    "note": "沙格港实景，维基共享资源照片，非事件当晚画面",
    "post": "2026-11-05-4.md",
    "size": 235025
+  },
+  {
+   "file": "shanghai-lilong.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shanghai-lilong.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 696946
   },
   {
    "file": "shuiximen-square.jpg",
@@ -1865,6 +1901,15 @@
    "note": "",
    "post": "",
    "size": 386678
+  },
+  {
+   "file": "yuanjiang-city.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yuanjiang-city.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 383384
   },
   {
    "file": "yuba-thumb.jpg",
