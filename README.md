@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 210 张。完整索引见 image_index.json。
+共 215 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -120,11 +120,13 @@
 | 2026-11-08 | 十天咬死七条狗，血却一滴不剩：布莱登伯勒野兽 | bladenboro-bobcat.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bladenboro-bobcat.jpg |
 | 2026-11-06 | 一声巨响传了5000公里，科学家找了15年才知道它是什么：深海异响Bloop | bloop-spectrogram.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bloop-spectrogram.jpg |
 | 2026-11-21 | 追了你一整夜的光，天一亮就没了：澳洲明明之光 | boulia-outback.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/boulia-outback.jpg |
+|  |  | buckeye-desert.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/buckeye-desert.jpg |
 | 2026-11-14 | 拍到了，底片没了，人找不到了：卡尔文UFO照片 | calvine-photo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-photo.jpg |
 |  |  | calvine-ufo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-ufo.jpg |
 | 2026-11-10 | 23架直升机围着一颗钻石飞，三个人回家就病倒了：卡什-兰德拉姆事件 | cash-landrum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/cash-landrum.jpg |
 | 2026-11-04 | 军方自己派了调查队，光却照单全收地继续来了四个月：科拉里斯光束事件 | colares-mural.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/colares-mural.jpg |
 | 2026-11-06 | 母亲当众受辱，儿子一刀捅死讨债人，一审无期二审五年：于欢案 | court-gavel.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/court-gavel.jpg |
+|  |  | dakeng-trail.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/dakeng-trail.jpg |
 | 2026-11-11 | 一夜之间，蹄印走过100英里雪地，还翻过屋顶：魔鬼脚印 | devil.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/devil.jpg |
 | 2026-11-21 | 三个少年看见同一个东西，眼睛颜色却对不上：多佛恶魔 | dover-sketch.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/dover-sketch.jpg |
 | 2026-11-05 | 掏了16只鸟，判了十年半：大学生掏鸟案 | eurasian-hobby.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/eurasian-hobby.jpg |
@@ -174,6 +176,7 @@
 |  |  | nina-wang-portrait.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-wang-portrait.jpg |
 |  |  | panama-cloudforest.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/panama-cloudforest.jpg |
 | 2026-11-22 | 雷达算出2.5马赫，文件却说证据不够：五角大楼UAP第八批解密 | pentagon-uap-radar-2023.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pentagon-uap-radar-2023.jpg |
+|  |  | petit-trianon.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/petit-trianon.jpg |
 | 2026-11-10 | 戴着猪面具砸劳力士店，被抓的那个说自己也是受害者：贝拉吉奥猪面具劫案 | pigmask-gonzalez.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pigmask-gonzalez.jpg |
 | 2026-11-22 | 四次判了死刑，第八年他无罪走出法庭：念斌案 | pingtan-bridge.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/pingtan-bridge.jpg |
 | 2026-11-10 | 五大洲的电网每60秒一起心跳，查了十年，元凶是后备电源：电网60秒脉冲 | powergrid-pulse.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/powergrid-pulse.png |
@@ -185,6 +188,7 @@
 | 2026-11-04 | “死者”活着回来了，被判死刑的人怎么办：佘祥林案 | scales-justice.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scales-justice.jpg |
 | 2026-11-14 | 进了酒吧，就再也没出来：布莱恩·沙弗失踪案 | shaffer-gateway.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shaffer-gateway.jpg |
 | 2026-11-05 | 飞机掉进海里，军方捞了三天，什么都没有：沙格港事件 | shag-harbour.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shag-harbour.jpg |
+|  |  | shanghai-lilong.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shanghai-lilong.jpg |
 | 2026-11-07 | 扶起一个人，赔了45876元：彭宇案 | shuiximen-square.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shuiximen-square.jpg |
 |  |  | sichuan-bamboo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sichuan-bamboo.jpg |
 | 2026-11-06 | 五个孩子在圣诞夜大火里消失，灰烬里却连一根骨头都没有：索德尔五兄妹失踪案 | sodder-billboard.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sodder-billboard.jpg |
@@ -214,6 +218,7 @@
 | 2026-11-08 | 一肘下去，1.39亿美元的毕加索破了个洞：永利《梦》案 | wynn-le-reve.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/wynn-le-reve.jpg |
 |  |  | yanan-elevated-road.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yanan-elevated-road.jpg |
 |  |  | yingkou-dragon.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yingkou-dragon.png |
+|  |  | yuanjiang-city.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yuanjiang-city.jpg |
 | 2026-11-02 | 食物和暖气就在手边，他却在小屋里撑了三个月，最后活活饿死：优巴县五人失踪案 | yuba-thumb.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/yuba-thumb.jpg |
 | 2026-11-05 | 65年没有名字，DNA终于把他还给了世界：纸箱男童案 | zarelli-tombstone.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/zarelli-tombstone.jpg |
 | 2026-11-11 | “死人”活着走回村，被判死缓的人怎么办：赵作海案 | zhao.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/zhao.jpg |
