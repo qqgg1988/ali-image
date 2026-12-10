@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 215,
+ "count": 220,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -976,6 +976,15 @@
    "size": 429760
   },
   {
+   "file": "ball-lightning-1901.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/ball-lightning-1901.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1734189
+  },
+  {
    "file": "belgian-f16.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/belgian-f16.jpg",
    "date": "2026-11-07",
@@ -1066,6 +1075,15 @@
    "size": 1305372
   },
   {
+   "file": "corncobs.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/corncobs.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 222073
+  },
+  {
    "file": "court-gavel.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/court-gavel.jpg",
    "date": "2026-11-06",
@@ -1082,6 +1100,15 @@
    "note": "",
    "post": "",
    "size": 461052
+  },
+  {
+   "file": "david-icke-2013.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/david-icke-2013.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 140813
   },
   {
    "file": "devil.jpg",
@@ -1363,6 +1390,15 @@
    "size": 81828
   },
   {
+   "file": "lingjiatan-museum.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lingjiatan-museum.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 146231
+  },
+  {
    "file": "loveland-iguana.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg",
    "date": "",
@@ -1613,6 +1649,15 @@
    "note": "天平示意图，非案件当事人或现场照片",
    "post": "2026-11-04-1.md",
    "size": 37647
+  },
+  {
+   "file": "setagaya-house.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/setagaya-house.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 224558
   },
   {
    "file": "shaffer-gateway.jpg",
