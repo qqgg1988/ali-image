@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 215 张。完整索引见 image_index.json。
+共 220 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -115,6 +115,7 @@
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
 | 2026-11-04 | 取1000块只扣1块钱，他按了171次：许霆案 | atm.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/atm.jpg |
 |  |  | badong-bridge.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/badong-bridge.jpg |
+|  |  | ball-lightning-1901.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/ball-lightning-1901.png |
 | 2026-11-07 | 战斗机锁住了它三次，飞行员却什么都没看见：比利时UFO浪潮 | belgian-f16.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/belgian-f16.jpg |
 | 2026-11-21 | 离一次婚，前妻直接变女首富，投票权还全还了回去：贝佐斯离婚案 | bezos-2017.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bezos-2017.jpg |
 | 2026-11-08 | 十天咬死七条狗，血却一滴不剩：布莱登伯勒野兽 | bladenboro-bobcat.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bladenboro-bobcat.jpg |
@@ -125,8 +126,10 @@
 |  |  | calvine-ufo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-ufo.jpg |
 | 2026-11-10 | 23架直升机围着一颗钻石飞，三个人回家就病倒了：卡什-兰德拉姆事件 | cash-landrum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/cash-landrum.jpg |
 | 2026-11-04 | 军方自己派了调查队，光却照单全收地继续来了四个月：科拉里斯光束事件 | colares-mural.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/colares-mural.jpg |
+|  |  | corncobs.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/corncobs.jpg |
 | 2026-11-06 | 母亲当众受辱，儿子一刀捅死讨债人，一审无期二审五年：于欢案 | court-gavel.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/court-gavel.jpg |
 |  |  | dakeng-trail.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/dakeng-trail.jpg |
+|  |  | david-icke-2013.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/david-icke-2013.jpg |
 | 2026-11-11 | 一夜之间，蹄印走过100英里雪地，还翻过屋顶：魔鬼脚印 | devil.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/devil.jpg |
 | 2026-11-21 | 三个少年看见同一个东西，眼睛颜色却对不上：多佛恶魔 | dover-sketch.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/dover-sketch.jpg |
 | 2026-11-05 | 掏了16只鸟，判了十年半：大学生掏鸟案 | eurasian-hobby.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/eurasian-hobby.jpg |
@@ -158,6 +161,7 @@
 | 2026-11-09 | 监控里他突然起身狂奔，翻过两米围栏冲进向日葵田：拉尔斯·米坦克失踪案 | lars-mittank.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lars-mittank.jpg |
 | 2026-11-02 | “18点30分，服下胶囊，等待信号。”写下这行字后，两个人戴着铅面具死了：巴西铅面具案 | lead-masks.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lead-masks.jpg |
 |  |  | lee-kun-hee.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lee-kun-hee.jpg |
+|  |  | lingjiatan-museum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lingjiatan-museum.jpg |
 |  |  | loveland-iguana.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg |
 | 2026-11-04 | 一个名字是借来的，追了他六周的人到死都没听他说过一句话：疯狂捕手 | mad-trapper-posse.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/mad-trapper-posse.jpg |
 | 2026-11-04 | 汽车出现一百多年之前，这片沙漠上空就已经有光在飘：马法之光 | marfa-lights.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/marfa-lights.jpg |
@@ -186,6 +190,7 @@
 | 2026-11-20 | 没人推也没风吹，几十斤的石头自己走了224米：死亡谷滑石 | racetrack-playa.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/racetrack-playa.jpg |
 |  |  | saginomiya-station.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/saginomiya-station.jpg |
 | 2026-11-04 | “死者”活着回来了，被判死刑的人怎么办：佘祥林案 | scales-justice.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scales-justice.jpg |
+|  |  | setagaya-house.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/setagaya-house.jpg |
 | 2026-11-14 | 进了酒吧，就再也没出来：布莱恩·沙弗失踪案 | shaffer-gateway.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shaffer-gateway.jpg |
 | 2026-11-05 | 飞机掉进海里，军方捞了三天，什么都没有：沙格港事件 | shag-harbour.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shag-harbour.jpg |
 |  |  | shanghai-lilong.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shanghai-lilong.jpg |
