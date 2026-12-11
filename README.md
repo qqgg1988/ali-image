@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 220 张。完整索引见 image_index.json。
+共 225 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -141,6 +141,7 @@
 |  |  | guo-li-court.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/guo-li-court.jpg |
 | 2026-11-22 | 提前9小时拉响警报，一百万人撤出，地震还是来了：1975年海城地震预报 | haicheng-city.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/haicheng-city.jpg |
 | 2026-11-20 | 副司令写了备忘录，国防部说没这回事：伦德尔沙姆森林事件 | halt-memo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/halt-memo.jpg |
+|  |  | hasshaku-jizo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/hasshaku-jizo.jpg |
 | 2026-11-05 | 孙辈一分没留，狗先分到1200万美元：赫尔姆斯利遗产案 | helmsley-mausoleum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/helmsley-mausoleum.jpg |
 | 2026-11-04 | 激光照过去，光球闪烁立刻翻倍：赫斯达伦之光 | hessdalen-valley.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/hessdalen-valley.jpg |
 | 2026-11-12 | 找了40年，实验室里造不出来，天上一次出现26条：三氢离子的"禁戒之光" | hh211.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/hh211.png |
@@ -176,6 +177,7 @@
 |  |  | montauk-beach.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/montauk-beach.jpg |
 |  |  | naga-fireball-commons-182.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-182.jpg |
 |  |  | naga-fireball-commons-185.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-185.jpg |
+|  |  | nie-shubin-shijiazhuang.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nie-shubin-shijiazhuang.jpg |
 | 2026-11-13 | 风水师说遗嘱是真的，法官说遗嘱是假的，830亿就这么没了：龚如心遗产案 | nina-tower-night.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-tower-night.jpg |
 |  |  | nina-wang-portrait.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nina-wang-portrait.jpg |
 |  |  | panama-cloudforest.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/panama-cloudforest.jpg |
@@ -189,6 +191,7 @@
 | 2026-11-08 | 142度倾斜、548年一圈，它在倒着绕太阳转：鲁宾望远镜发现逆行天体R631 | r631-orbit.gif | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/r631-orbit.gif |
 | 2026-11-20 | 没人推也没风吹，几十斤的石头自己走了224米：死亡谷滑石 | racetrack-playa.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/racetrack-playa.jpg |
 |  |  | saginomiya-station.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/saginomiya-station.jpg |
+|  |  | sanxingdui-tree.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sanxingdui-tree.jpg |
 | 2026-11-04 | “死者”活着回来了，被判死刑的人怎么办：佘祥林案 | scales-justice.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scales-justice.jpg |
 |  |  | setagaya-house.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/setagaya-house.jpg |
 | 2026-11-14 | 进了酒吧，就再也没出来：布莱恩·沙弗失踪案 | shaffer-gateway.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shaffer-gateway.jpg |
@@ -211,10 +214,12 @@
 |  |  | this-man.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/this-man.jpg |
 | 2026-11-14 | 火药库炸了，死者衣服却不翼而飞：王恭厂大爆炸 | tianqi-map-1626.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tianqi-map-1626.jpg |
 | 2026-11-12 | 逃368万过路费判无期，重审改判两年半：禹州天价过路费案 | toll-plaza.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/toll-plaza.jpg |
+|  |  | trevor-deely-baggot.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/trevor-deely-baggot.jpg |
 | 2026-11-04 | 天上多出一个太阳，2150平方公里森林被推平，现场却没有坑：通古斯大爆炸 | tunguska-trees.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tunguska-trees.jpg |
 | 2026-11-14 | 晴空万里，天上掉下生肉：肯塔基肉雨 | turkey-vulture.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/turkey-vulture.jpg |
 | 2026-11-12 | 下降杆推到底，直升机却自己爬升1800英尺：科恩直升机事件 | uh1h-huey.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/uh1h-huey.jpg |
 | 2026-11-22 | 每到春秋就响，整个太平洋都听得见，三十多年找不到声源：深海异响Upsweep | upsweep-spectrogram.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/upsweep-spectrogram.jpg |
+|  |  | uss-omaha.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/uss-omaha.jpg |
 |  |  | vela-double-flash.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/vela-double-flash.png |
 | 2026-11-09 | 房子一平没住，3900万欧元定金先没了：利奥波德别墅案 | villa-leopolda.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/villa-leopolda.jpg |
 | 2026-11-07 | 亮了二十年，暗下去又亮回来：VT J1906+0849 | vt-j1906-radio.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/vt-j1906-radio.png |
