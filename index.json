@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 225,
+ "count": 230,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1030,6 +1030,15 @@
    "size": 36761
   },
   {
+   "file": "brinicle.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/brinicle.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 200545
+  },
+  {
    "file": "buckeye-desert.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/buckeye-desert.jpg",
    "date": "",
@@ -1309,6 +1318,24 @@
    "size": 220245
   },
   {
+   "file": "jiangkou-min-river.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/jiangkou-min-river.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 104241
+  },
+  {
+   "file": "joan-risch.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/joan-risch.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 65008
+  },
+  {
    "file": "joyita-1955.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/joyita-1955.jpg",
    "date": "2026-11-21",
@@ -1516,6 +1543,15 @@
    "size": 213973
   },
   {
+   "file": "mothman-statue.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/mothman-statue.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 834828
+  },
+  {
    "file": "naga-fireball-commons-182.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-182.jpg",
    "date": "",
@@ -1676,6 +1712,15 @@
    "note": "天平示意图，非案件当事人或现场照片",
    "post": "2026-11-04-1.md",
    "size": 37647
+  },
+  {
+   "file": "scarborough-toronto.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scarborough-toronto.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 275160
   },
   {
    "file": "setagaya-house.jpg",
