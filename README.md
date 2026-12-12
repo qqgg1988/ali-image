@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 225 张。完整索引见 image_index.json。
+共 230 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -121,6 +121,7 @@
 | 2026-11-08 | 十天咬死七条狗，血却一滴不剩：布莱登伯勒野兽 | bladenboro-bobcat.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bladenboro-bobcat.jpg |
 | 2026-11-06 | 一声巨响传了5000公里，科学家找了15年才知道它是什么：深海异响Bloop | bloop-spectrogram.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bloop-spectrogram.jpg |
 | 2026-11-21 | 追了你一整夜的光，天一亮就没了：澳洲明明之光 | boulia-outback.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/boulia-outback.jpg |
+|  |  | brinicle.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/brinicle.png |
 |  |  | buckeye-desert.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/buckeye-desert.jpg |
 | 2026-11-14 | 拍到了，底片没了，人找不到了：卡尔文UFO照片 | calvine-photo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-photo.jpg |
 |  |  | calvine-ufo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-ufo.jpg |
@@ -152,6 +153,8 @@
 | 2026-11-03 | 用了八个假名、撕掉所有标签，她却连名字都没留下：冰谷女 | isdal-sketch.webp | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/isdal-sketch.webp |
 | 2026-11-06 | 机长说它比航母还大两倍，跟了747整整640公里：日航1628号班机事件 | jal1628-sketch.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/jal1628-sketch.jpg |
 | 2026-11-11 | 3.2万美元原封不动留在车里，一家三口却再也没回来：杰米森一家失踪案 | jamison.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/jamison.jpg |
+|  |  | jiangkou-min-river.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/jiangkou-min-river.jpg |
+|  |  | joan-risch.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/joan-risch.jpg |
 | 2026-11-21 | 25个人上了船，船回来了，人一个都没回来：MV乔伊塔号幽灵船 | joyita-1955.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/joyita-1955.jpg |
 | 2026-11-09 | 下了两个月血红色的雨，雨里还捞出了活细胞：喀拉拉红雨 | kerala-red-rain.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/kerala-red-rain.jpg |
 | 2026-11-09 | 两个雷达光点合而为一，战斗机那一个再也没分开：金罗斯事件 | kinross-airbase.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/kinross-airbase.jpg |
@@ -175,6 +178,7 @@
 | 2026-11-13 | 测谎过了，物证被当垃圾扔了：凤凰山孟照国事件 | meng-zhaoguo-jingpo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/meng-zhaoguo-jingpo.jpg |
 |  |  | missy-bevers-church-aerial.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/missy-bevers-church-aerial.jpg |
 |  |  | montauk-beach.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/montauk-beach.jpg |
+|  |  | mothman-statue.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/mothman-statue.jpg |
 |  |  | naga-fireball-commons-182.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-182.jpg |
 |  |  | naga-fireball-commons-185.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/naga-fireball-commons-185.jpg |
 |  |  | nie-shubin-shijiazhuang.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/nie-shubin-shijiazhuang.jpg |
@@ -193,6 +197,7 @@
 |  |  | saginomiya-station.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/saginomiya-station.jpg |
 |  |  | sanxingdui-tree.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sanxingdui-tree.jpg |
 | 2026-11-04 | “死者”活着回来了，被判死刑的人怎么办：佘祥林案 | scales-justice.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scales-justice.jpg |
+|  |  | scarborough-toronto.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/scarborough-toronto.jpg |
 |  |  | setagaya-house.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/setagaya-house.jpg |
 | 2026-11-14 | 进了酒吧，就再也没出来：布莱恩·沙弗失踪案 | shaffer-gateway.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shaffer-gateway.jpg |
 | 2026-11-05 | 飞机掉进海里，军方捞了三天，什么都没有：沙格港事件 | shag-harbour.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/shag-harbour.jpg |
