@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 230,
+ "count": 235,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1048,6 +1048,15 @@
    "size": 166208
   },
   {
+   "file": "bunnyman-bridge-night.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bunnyman-bridge-night.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 25339
+  },
+  {
    "file": "calvine-photo.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-photo.jpg",
    "date": "2026-11-14",
@@ -1075,6 +1084,15 @@
    "size": 39729
   },
   {
+   "file": "chang-kuo-wei.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/chang-kuo-wei.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 494787
+  },
+  {
    "file": "colares-mural.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/colares-mural.jpg",
    "date": "2026-11-04",
@@ -1091,6 +1109,15 @@
    "note": "",
    "post": "",
    "size": 222073
+  },
+  {
+   "file": "corrie-mckeague-map.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/corrie-mckeague-map.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 87710
   },
   {
    "file": "court-gavel.jpg",
@@ -1451,6 +1478,15 @@
    "note": "追捕疯狂捕手的皇家骑警队员合影，皇家骑警摄，维基共享资源，公共领域",
    "post": "2026-11-04-rerun-test-1.md",
    "size": 237648
+  },
+  {
+   "file": "malmstrom-launch-facility.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/malmstrom-launch-facility.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 434574
   },
   {
    "file": "marfa-lights.jpg",
@@ -1856,6 +1892,15 @@
    "note": "最高人民法院第四巡回法庭大楼外景，郑州，维基共享资源照片；非审理本案的法院，仅作法院建筑示意",
    "post": "2026-11-20-2.md",
    "size": 302163
+  },
+  {
+   "file": "sword-of-goujian.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sword-of-goujian.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 79715
   },
   {
    "file": "taihang-mountains.jpg",
