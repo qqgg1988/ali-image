@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 230 张。完整索引见 image_index.json。
+共 235 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -123,11 +123,14 @@
 | 2026-11-21 | 追了你一整夜的光，天一亮就没了：澳洲明明之光 | boulia-outback.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/boulia-outback.jpg |
 |  |  | brinicle.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/brinicle.png |
 |  |  | buckeye-desert.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/buckeye-desert.jpg |
+|  |  | bunnyman-bridge-night.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/bunnyman-bridge-night.jpg |
 | 2026-11-14 | 拍到了，底片没了，人找不到了：卡尔文UFO照片 | calvine-photo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-photo.jpg |
 |  |  | calvine-ufo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/calvine-ufo.jpg |
 | 2026-11-10 | 23架直升机围着一颗钻石飞，三个人回家就病倒了：卡什-兰德拉姆事件 | cash-landrum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/cash-landrum.jpg |
+|  |  | chang-kuo-wei.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/chang-kuo-wei.jpg |
 | 2026-11-04 | 军方自己派了调查队，光却照单全收地继续来了四个月：科拉里斯光束事件 | colares-mural.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/colares-mural.jpg |
 |  |  | corncobs.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/corncobs.jpg |
+|  |  | corrie-mckeague-map.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/corrie-mckeague-map.png |
 | 2026-11-06 | 母亲当众受辱，儿子一刀捅死讨债人，一审无期二审五年：于欢案 | court-gavel.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/court-gavel.jpg |
 |  |  | dakeng-trail.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/dakeng-trail.jpg |
 |  |  | david-icke-2013.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/david-icke-2013.jpg |
@@ -168,6 +171,7 @@
 |  |  | lingjiatan-museum.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/lingjiatan-museum.jpg |
 |  |  | loveland-iguana.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/loveland-iguana.jpg |
 | 2026-11-04 | 一个名字是借来的，追了他六周的人到死都没听他说过一句话：疯狂捕手 | mad-trapper-posse.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/mad-trapper-posse.jpg |
+|  |  | malmstrom-launch-facility.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/malmstrom-launch-facility.jpg |
 | 2026-11-04 | 汽车出现一百多年之前，这片沙漠上空就已经有光在飘：马法之光 | marfa-lights.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/marfa-lights.jpg |
 | 2026-11-22 | 撞车19分钟后，警察赶到时她已经不见了：莫拉·默里失踪案 | maura-route112.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/maura-route112.jpg |
 |  |  | maura2.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/maura2.jpg |
@@ -213,6 +217,7 @@
 | 2026-11-14 | 全国飞机停飞，天上那个发光的东西还在飞：11月13日全美UFO之夜 | starship-flight8.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/starship-flight8.jpg |
 |  |  | steve-aurora.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/steve-aurora.jpg |
 | 2026-11-20 | 他抢着承认自己是杀人犯，法院却死活不认：王书金案 | supreme-court-circuit4.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/supreme-court-circuit4.jpg |
+|  |  | sword-of-goujian.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/sword-of-goujian.jpg |
 |  |  | taihang-mountains.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/taihang-mountains.jpg |
 | 2026-11-05 | 全镇只有2%的人听见，仪器却什么都没录到：塔奥斯嗡嗡声 | taos-pueblo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/taos-pueblo.jpg |
 | 2026-11-04 | 战斗机刚要开火，武器面板当场熄了：1976年德黑兰UFO拦截事件 | tehran-f4.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/tehran-f4.jpg |
