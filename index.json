@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 250,
+ "count": 256,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1064,6 +1064,60 @@
    "note": "",
    "post": "",
    "size": 180274
+  },
+  {
+   "file": "2026-12-17-1-ben-mcdaniel.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-17-1-ben-mcdaniel.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 47155
+  },
+  {
+   "file": "2026-12-17-2-texas-capitol.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-17-2-texas-capitol.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 2144352
+  },
+  {
+   "file": "2026-12-17-3-polybius.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-17-3-polybius.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 8411
+  },
+  {
+   "file": "2026-12-17-4-tokyo-stadium.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-17-4-tokyo-stadium.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 4144791
+  },
+  {
+   "file": "2026-12-17-5-dna.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-17-5-dna.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 107885
+  },
+  {
+   "file": "2026-12-17-reserve-1-liu-he.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-17-reserve-1-liu-he.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 4969381
   },
   {
    "file": "aguadilla-airport.jpg",
