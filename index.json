@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 262,
+ "count": 264,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1172,6 +1172,24 @@
    "note": "",
    "post": "",
    "size": 159331
+  },
+  {
+   "file": "2026-12-18-trial-kunekune.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-trial-kunekune.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 104176
+  },
+  {
+   "file": "2026-12-19-3-kunekune.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-3-kunekune.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 104176
   },
   {
    "file": "aguadilla-airport.jpg",
