@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 256,
+ "count": 262,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1117,7 +1117,61 @@
    "title": "",
    "note": "",
    "post": "",
-   "size": 4969381
+   "size": 3662066
+  },
+  {
+   "file": "2026-12-18-1-omaha.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-1-omaha.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 407961
+  },
+  {
+   "file": "2026-12-18-2-mcdonalds.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-2-mcdonalds.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 32301
+  },
+  {
+   "file": "2026-12-18-3-catatumbo.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-3-catatumbo.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 111414
+  },
+  {
+   "file": "2026-12-18-4-ohare.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-4-ohare.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1574859
+  },
+  {
+   "file": "2026-12-18-5-kramatorsk.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-5-kramatorsk.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 684160
+  },
+  {
+   "file": "2026-12-18-reserve-1-banqiao.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-18-reserve-1-banqiao.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 159331
   },
   {
    "file": "aguadilla-airport.jpg",
