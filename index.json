@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 264,
+ "count": 269,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1183,6 +1183,24 @@
    "size": 104176
   },
   {
+   "file": "2026-12-19-1-campus-gateway.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-1-campus-gateway.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 359300
+  },
+  {
+   "file": "2026-12-19-2-zhengzhou.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-2-zhengzhou.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 83458
+  },
+  {
    "file": "2026-12-19-3-kunekune.jpg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-3-kunekune.jpg",
    "date": "",
@@ -1190,6 +1208,33 @@
    "note": "",
    "post": "",
    "size": 104176
+  },
+  {
+   "file": "2026-12-19-4-spring-heeled-jack.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-4-spring-heeled-jack.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 520985
+  },
+  {
+   "file": "2026-12-19-5-johannesburg.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-5-johannesburg.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 105322
+  },
+  {
+   "file": "2026-12-19-reserve-1-guangxu.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-19-reserve-1-guangxu.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 562841
   },
   {
    "file": "aguadilla-airport.jpg",
