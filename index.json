@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 275,
+ "count": 281,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1261,7 +1261,7 @@
    "title": "",
    "note": "",
    "post": "",
-   "size": 74317
+   "size": 112584
   },
   {
    "file": "2026-12-20-4-glomar.jpg",
@@ -1289,6 +1289,60 @@
    "note": "",
    "post": "",
    "size": 415215
+  },
+  {
+   "file": "2026-12-21-1-rotenburg.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-21-1-rotenburg.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 52227
+  },
+  {
+   "file": "2026-12-21-2-pittsburgh-courthouse.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-21-2-pittsburgh-courthouse.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 798366
+  },
+  {
+   "file": "2026-12-21-3-dancing-plague.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-21-3-dancing-plague.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 467763
+  },
+  {
+   "file": "2026-12-21-4-gevaudan.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-21-4-gevaudan.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 50105
+  },
+  {
+   "file": "2026-12-21-5-wood-green.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-21-5-wood-green.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1553362
+  },
+  {
+   "file": "2026-12-21-reserve-hongjiang.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-21-reserve-hongjiang.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 3828906
   },
   {
    "file": "aguadilla-airport.jpg",
