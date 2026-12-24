@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 299,
+ "count": 300,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1460,6 +1460,15 @@
    "note": "",
    "post": "",
    "size": 244669
+  },
+  {
+   "file": "2026-12-24-2-cleaners.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-24-2-cleaners.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 251034
   },
   {
    "file": "2026-12-24-2-hobby.jpg",
