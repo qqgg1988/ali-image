@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 299 张。完整索引见 image_index.json。
+共 300 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -169,6 +169,7 @@
 |  |  | 2026-12-23-5-garter.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-23-5-garter.jpg |
 |  |  | 2026-12-23-reserve-beijing.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-23-reserve-beijing.jpg |
 |  |  | 2026-12-24-1-villisca.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-24-1-villisca.jpg |
+|  |  | 2026-12-24-2-cleaners.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-24-2-cleaners.jpg |
 |  |  | 2026-12-24-2-hobby.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-24-2-hobby.jpg |
 |  |  | 2026-12-24-3-toilet.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-24-3-toilet.jpg |
 |  |  | 2026-12-24-4-times-square.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-24-4-times-square.jpg |
