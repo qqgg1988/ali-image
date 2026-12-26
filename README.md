@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 306 张。完整索引见 image_index.json。
+共 312 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -181,6 +181,12 @@
 |  |  | 2026-12-25-4-jersey-devil.svg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-25-4-jersey-devil.svg |
 |  |  | 2026-12-25-5-clive-diary.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-25-5-clive-diary.png |
 |  |  | 2026-12-25-reserve-1-pku.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-25-reserve-1-pku.jpg |
+|  |  | 2026-12-26-1-wallace.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-26-1-wallace.jpg |
+|  |  | 2026-12-26-2-court.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-26-2-court.jpg |
+|  |  | 2026-12-26-3-milky-seas.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-26-3-milky-seas.jpg |
+|  |  | 2026-12-26-4-ummo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-26-4-ummo.jpg |
+|  |  | 2026-12-26-5-dimethylmercury.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-26-5-dimethylmercury.jpg |
+|  |  | 2026-12-26-reserve-1-peking-man.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-26-reserve-1-peking-man.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
