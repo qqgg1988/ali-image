@@ -1,7 +1,7 @@
 {
  "repo": "qqgg1988/ali-image",
  "cdn_base": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main",
- "count": 312,
+ "count": 319,
  "images": [
   {
    "file": "2026-11-15-naga-fireballs.jpg",
@@ -1543,6 +1543,15 @@
    "size": 114632
   },
   {
+   "file": "2026-12-25-4-jersey-devil.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-25-4-jersey-devil.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 291218
+  },
+  {
    "file": "2026-12-25-4-jersey-devil.svg",
    "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-25-4-jersey-devil.svg",
    "date": "",
@@ -1622,6 +1631,60 @@
    "note": "",
    "post": "",
    "size": 66776
+  },
+  {
+   "file": "2026-12-27-1-hakamada.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-1-hakamada.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 420400
+  },
+  {
+   "file": "2026-12-27-2-zhaoyu.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-2-zhaoyu.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 257713
+  },
+  {
+   "file": "2026-12-27-3-saruyume.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-3-saruyume.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 258688
+  },
+  {
+   "file": "2026-12-27-4-marozi.png",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-4-marozi.png",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 271193
+  },
+  {
+   "file": "2026-12-27-5-salon.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-5-salon.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 152768
+  },
+  {
+   "file": "2026-12-27-reserve-1-hualien.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-reserve-1-hualien.jpg",
+   "date": "",
+   "title": "",
+   "note": "",
+   "post": "",
+   "size": 1446810
   },
   {
    "file": "aguadilla-airport.jpg",
