@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 319 张。完整索引见 image_index.json。
+共 325 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -194,6 +194,12 @@
 |  |  | 2026-12-27-4-marozi.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-4-marozi.png |
 |  |  | 2026-12-27-5-salon.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-5-salon.jpg |
 |  |  | 2026-12-27-reserve-1-hualien.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-27-reserve-1-hualien.jpg |
+|  |  | 2026-12-28-1-kyoto.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-28-1-kyoto.jpg |
+|  |  | 2026-12-28-2-kuaibo.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-28-2-kuaibo.jpg |
+|  |  | 2026-12-28-3-celeste.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-28-3-celeste.jpg |
+|  |  | 2026-12-28-4-dixon.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-28-4-dixon.jpg |
+|  |  | 2026-12-28-5-hela.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-28-5-hela.jpg |
+|  |  | 2026-12-28-reserve-1-lao.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-28-reserve-1-lao.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
