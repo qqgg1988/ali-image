@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 337 张。完整索引见 image_index.json。
+共 343 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -212,6 +212,12 @@
 |  |  | 2026-12-30-4-arcturus.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-30-4-arcturus.jpg |
 |  |  | 2026-12-30-5-hydrocephalus.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-30-5-hydrocephalus.jpg |
 |  |  | 2026-12-30-reserve-bengbu.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-30-reserve-bengbu.jpg |
+|  |  | 2026-12-31-1-kitakyushu.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-1-kitakyushu.jpg |
+|  |  | 2026-12-31-2-iowa-prison.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-2-iowa-prison.jpg |
+|  |  | 2026-12-31-3-eternal-flame.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-3-eternal-flame.jpg |
+|  |  | 2026-12-31-4-loch-morar.webp | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-4-loch-morar.webp |
+|  |  | 2026-12-31-5-breathalyzer.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-5-breathalyzer.jpg |
+|  |  | 2026-12-31-reserve-famen.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-reserve-famen.jpg |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
