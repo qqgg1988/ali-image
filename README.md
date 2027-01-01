@@ -219,7 +219,7 @@
 |  |  | 2026-12-31-5-breathalyzer.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-5-breathalyzer.jpg |
 |  |  | 2026-12-31-reserve-famen.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2026-12-31-reserve-famen.jpg |
 |  |  | 2027-01-01-1-skidmore.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-1-skidmore.jpg |
-|  |  | 2027-01-01-2-bezos.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-2-bezos.jpg |
+|  |  | 2027-01-01-2-simpson.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-2-simpson.jpg |
 |  |  | 2027-01-01-3-oki.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-3-oki.jpg |
 |  |  | 2027-01-01-4-nordkvist.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-4-nordkvist.jpg |
 |  |  | 2027-01-01-5-meningioma.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-5-meningioma.jpg |
