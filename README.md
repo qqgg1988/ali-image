@@ -3,7 +3,7 @@
 阿力档案 · 每日悬案帖配图存档。直链格式：
 `https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/<文件名>`
 
-共 349 张。完整索引见 image_index.json。
+共 355 张。完整索引见 image_index.json。
 
 | 日期 | 帖子 | 文件 | 直链 |
 |---|---|---|---|
@@ -224,6 +224,12 @@
 |  |  | 2027-01-01-4-nordkvist.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-4-nordkvist.jpg |
 |  |  | 2027-01-01-5-meningioma.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-5-meningioma.jpg |
 |  |  | 2027-01-01-reserve-fudan.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-01-reserve-fudan.jpg |
+|  |  | 2027-01-02-1-lake-bodom.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-02-1-lake-bodom.jpg |
+|  |  | 2027-01-02-2-bumblebee.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-02-2-bumblebee.jpg |
+|  |  | 2027-01-02-3-pied-piper.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-02-3-pied-piper.jpg |
+|  |  | 2027-01-02-4-bandiagara.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-02-4-bandiagara.jpg |
+|  |  | 2027-01-02-5-yamaguchi.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-02-5-yamaguchi.jpg |
+|  |  | 2027-01-02-reserve-xinhuang.png | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/2027-01-02-reserve-xinhuang.png |
 | 2026-11-08 | 入水不减速，出水一变二，军方十年后说是孔明灯：阿瓜迪利亚UAP事件 | aguadilla-airport.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/aguadilla-airport.jpg |
 | 2026-11-13 | 她本来只想拍彩虹，镜头里却飘过一只水母：安克雷奇水母状不明物 | anchorage-jellyfish-2026.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/anchorage-jellyfish-2026.jpg |
 | 2026-11-08 | 凌晨3点45分，9岁女孩独自走进暴雨：阿莎·德格里失踪案 | asha-lincoln.jpg | https://cdn.jsdelivr.net/gh/qqgg1988/ali-image@main/daily/asha-lincoln.jpg |
